@@ -38,21 +38,7 @@
 <br>
 <br>
 
-<h2 align="left"> $\color{lightblue}{\text{"Where is my friend Smiley?"}}$
-  <br> - Chocolate
-  <br> (Me)
-</h2>
-<h2 align="right"> $\color{lightgreen}{\text{"君の名前はきっとスマイリー"}}$
-  <br> Derek -
-  <br> (@LookOut1D)
-</h2>
-<h2 align="left"> $\color{lightblue}{\text{"Mm~ Have you seen Smiley?"}}$
-  <br> - Chocolate
-  <br> (Me (˶ᵔ ᵕ ᵔ˶)♡ )
-</h2>
-<h2 align="right"> $\color{lightgreen}{\text{"僕が勝手につけました"}}$
-  <br> Derek -
-  <br> (@LookOut1D)
+<h2 align="center"> $\color{blue}{\text{My biggest fear is that eventually you will see me the way I see myself.}}$
 </h2>
 <br>
   <br>
