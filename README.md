@@ -38,7 +38,7 @@
 <br>
 <br>
 
-<h2 align="center"> $\color{blue}{\text{My biggest fear is that eventually you will see me the way I see myself.}}$
+<h2 align="center"> $\color{orange}{\text{"My biggest fear is that eventually you will see me the way I see myself".}}$
 </h2>
 <br>
   <br>
