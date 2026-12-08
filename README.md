@@ -9,7 +9,9 @@
 <p>
 <img align="left" width="300" height="300" alt="Removal-90" src="https://github.com/user-attachments/assets/146fdbb5-a527-4ae6-b1ef-a2bd9b6e74d6" /> <h3 align="left"> $\color{lightblue}{\text{Chocolate or the name of Pony I currently wear,}}$
 <br> $\color{lightblue}{\text{Nicknames OK too, ~\color{orange}16 y.o.,}}$ 
-<br> $\color{lightblue}{\text{She/Any, MBTI - INFP, C+H enc,}} ~ \color{orange}{\text{Sit with me, please,}}$
+<br> $\color{lightblue}{\text{She/Any, MBTI - INFP, C+H enc,}}$
+  <br> $\color{lightblue}{\text{If I'm sitting alone? Sit with me,}}$
+  <br> $\color{lightblue]{\text{If I'm sitting with someone? Sit with ~\color{orange}US.}}$
 </p>
   <h4 align="left">♡ ᵔᵕᵔ I'm an akward and shy person, but if the person I'm talking to is comfortable for me enough, I can get really excited or over talkative or be talking nonsense, You know,
   <br>
