@@ -11,7 +11,7 @@
 <br> $\color{lightblue}{\text{Nicknames OK too, ~\color{orange}16 y.o.,}}$ 
 <br> $\color{lightblue}{\text{She/Any, MBTI - INFP, C+H enc,}}$
   <br> $\color{lightblue}{\text{If I'm sitting alone? Sit with me,}}$
-  <br> $\color{lightblue]{\text{If I'm sitting with someone? Sit with ~\color{orange}US.}}$
+  <br> $\color{lightblue}{\text{If I'm sitting with someone? Sit with ~\color{orange}US.}}$
 </p>
   <h4 align="left">♡ ᵔᵕᵔ I'm an akward and shy person, but if the person I'm talking to is comfortable for me enough, I can get really excited or over talkative or be talking nonsense, You know,
   <br>
